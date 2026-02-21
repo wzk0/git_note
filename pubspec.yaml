@@ -1,0 +1,55 @@
+name: git_note
+description: "A new Flutter project."
+version: 0.0.1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  get: ^4.7.3
+  flutter_material_design_icons: ^1.1.7447
+  shared_preferences: ^2.5.4
+  smooth_page_indicator: ^2.0.1
+  flutter_svg: ^2.2.3
+  cryptography: ^2.9.0
+  openssh_ed25519: ^1.1.0
+  fluttertoast: ^9.0.0
+  http: ^1.6.0
+  file_picker: ^10.3.10
+  permission_handler: ^12.0.1
+  git: ^2.3.2
+  git2dart: ^0.4.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/icon/gitee.svg
+    
+  fonts:
+    - family: MiSans
+      fonts:
+        - asset: assets/fonts/MiSans-Regular.ttf
+          weight: 400
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
